@@ -15,10 +15,6 @@ This project applies **Machine Learning** to analyze soil health and provide act
 - Scikit-learn
 - Jupyter Notebook / VS Code
 
-## 🪴 Dashboard Previews
-| Soil Monitoring | Feature Importance |
-|------------------|-------------------|
-| ![Scatter Plot](assets/screenshots/dashboard.png) | ![Feature Importance](assets/screenshots/feature_importance.png) |
 
 ## 🚀 Run Locally
 ```bash
@@ -26,3 +22,10 @@ git clone https://github.com/<your-username>/agritech-ai-dashboard.git
 cd agritech-ai-dashboard
 pip install -r requirements.txt
 jupyter notebook
+
+## 🌾 Future Enhancements
+- Integrate live IoT data (ESP32 + Firebase)
+- Deploy a Streamlit web dashboard
+- Add cloud data storage for large-scale farms
+
+
