@@ -18,7 +18,7 @@ This project applies **Machine Learning** to analyze soil health and provide act
 
 ## 🚀 Run Locally
 ```bash
-git clone https://github.com/<alexiajolicoeur>/agritech-ai-dashboard.git
+git clone https://github.com/alexiajolicoeur/agritech-ai-dashboard.git
 cd agritech-ai-dashboard
 pip install -r requirements.txt
 jupyter notebook
